@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:07:26.742Z",
+  "updated": "2026-12-17T17:59:45.055Z",
   "history": {
     "fuel": [
       {
@@ -301,8 +301,8 @@
       },
       {
         "date": "2026-12-17",
-        "tola24k": 381830,
-        "spotUsdOz": 3679.320068
+        "tola24k": 384944,
+        "spotUsdOz": 3709.320068
       }
     ]
   },
@@ -335,11 +335,11 @@
         "date": "2026-12-17"
       },
       "GBP": {
-        "rate": 354.3,
+        "rate": 353.96,
         "date": "2026-12-17"
       },
       "EUR": {
-        "rate": 296.71,
+        "rate": 296.39,
         "date": "2026-12-17"
       },
       "JPY": {
@@ -351,7 +351,7 @@
         "date": "2026-12-17"
       },
       "KWD": {
-        "rate": 888.84,
+        "rate": 889.01,
         "date": "2026-12-17"
       },
       "OMR": {
@@ -363,19 +363,19 @@
         "date": "2026-12-17"
       },
       "CAD": {
-        "rate": 191.56,
+        "rate": 191.46,
         "date": "2026-12-17"
       },
       "AUD": {
-        "rate": 177.53,
+        "rate": 177.49,
         "date": "2026-12-17"
       },
       "CNY": {
-        "rate": 41.29,
+        "rate": 41.28,
         "date": "2026-12-17"
       },
       "MYR": {
-        "rate": 66.19,
+        "rate": 66.17,
         "date": "2026-12-17"
       },
       "TRY": {
@@ -394,20 +394,20 @@
   },
   "gold": {
     "date": "2026-12-17",
-    "updated": "2026-12-17T11:07:07Z",
-    "spotUsdOz": 3679.320068,
+    "updated": "2026-12-17T17:59:38Z",
+    "spotUsdOz": 3709.320068,
     "usdPkr": 276.74,
     "premiumPct": 0,
-    "gram24k": 32736,
-    "tola24k": 381830,
-    "tenGram24k": 327363,
-    "gram22k": 30008,
-    "tola22k": 350011,
-    "tenGram22k": 300083,
-    "tola21k": 334101,
-    "tola18k": 286373,
-    "silverSpotUsdOz": 43.246498,
-    "silverTola": 4488,
+    "gram24k": 33003,
+    "tola24k": 384944,
+    "tenGram24k": 330033,
+    "gram22k": 30253,
+    "tola22k": 352865,
+    "tenGram22k": 302530,
+    "tola21k": 336826,
+    "tola18k": 288708,
+    "silverSpotUsdOz": 43.496498,
+    "silverTola": 4514,
     "source": "World spot price (gold-api.com) converted at the open-market dollar rate"
   },
   "lpg": {
