@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:06:32.145Z",
+  "updated": "2026-12-21T21:13:36.847Z",
   "history": {
     "fuel": [
       {
@@ -323,6 +323,11 @@
         "date": "2026-12-21",
         "tola24k": 377918,
         "spotUsdOz": 3638.860107
+      },
+      {
+        "date": "2026-12-22",
+        "tola24k": 375820,
+        "spotUsdOz": 3618.919922
       }
     ]
   },
@@ -335,7 +340,7 @@
   },
   "reference": {
     "date": "2026-12-21",
-    "usd": 276.95,
+    "usd": 276.93,
     "source": "Frankfurter central-bank reference rate"
   },
   "otherCurrencies": {
@@ -343,7 +348,7 @@
     "source": "Frankfurter (central-bank reference rates) applied to the dollar rate",
     "rates": {
       "USD": {
-        "rate": 276.95,
+        "rate": 276.93,
         "date": "2026-12-21"
       },
       "AED": {
@@ -355,11 +360,11 @@
         "date": "2026-12-21"
       },
       "GBP": {
-        "rate": 354.43,
+        "rate": 354.28,
         "date": "2026-12-21"
       },
       "EUR": {
-        "rate": 296.43,
+        "rate": 296.5,
         "date": "2026-12-21"
       },
       "JPY": {
@@ -367,35 +372,35 @@
         "date": "2026-12-21"
       },
       "QAR": {
-        "rate": 76.09,
+        "rate": 76.08,
         "date": "2026-12-21"
       },
       "KWD": {
-        "rate": 889.83,
+        "rate": 889.45,
         "date": "2026-12-21"
       },
       "OMR": {
-        "rate": 720.29,
+        "rate": 720.23,
         "date": "2026-12-21"
       },
       "BHD": {
-        "rate": 736.57,
+        "rate": 736.52,
         "date": "2026-12-21"
       },
       "CAD": {
-        "rate": 191.99,
+        "rate": 192.07,
         "date": "2026-12-21"
       },
       "AUD": {
-        "rate": 178.98,
+        "rate": 179.12,
         "date": "2026-12-21"
       },
       "CNY": {
-        "rate": 41.35,
+        "rate": 41.34,
         "date": "2026-12-21"
       },
       "MYR": {
-        "rate": 66.19,
+        "rate": 66.17,
         "date": "2026-12-21"
       },
       "TRY": {
@@ -413,21 +418,21 @@
     }
   },
   "gold": {
-    "date": "2026-12-21",
-    "updated": "2026-12-21T12:06:04Z",
-    "spotUsdOz": 3638.860107,
-    "usdPkr": 276.95,
+    "date": "2026-12-22",
+    "updated": "2026-12-21T21:13:35Z",
+    "spotUsdOz": 3618.919922,
+    "usdPkr": 276.93,
     "premiumPct": 0,
-    "gram24k": 32401,
-    "tola24k": 377918,
-    "tenGram24k": 324009,
-    "gram22k": 29701,
-    "tola22k": 346425,
-    "tenGram22k": 297009,
-    "tola21k": 330678,
-    "tola18k": 283438,
-    "silverSpotUsdOz": 42.709499,
-    "silverTola": 4436,
+    "gram24k": 32221,
+    "tola24k": 375820,
+    "tenGram24k": 322211,
+    "gram22k": 29536,
+    "tola22k": 344502,
+    "tenGram22k": 295360,
+    "tola21k": 328842,
+    "tola18k": 281865,
+    "silverSpotUsdOz": 42.033501,
+    "silverTola": 4365,
     "source": "World spot price (gold-api.com) converted at the open-market dollar rate"
   },
   "lpg": {
