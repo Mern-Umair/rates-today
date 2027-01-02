@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:16:00.096Z",
+  "updated": "2027-01-02T11:39:18.697Z",
   "history": {
     "fuel": [
       {
@@ -381,7 +381,7 @@
       },
       {
         "date": "2027-01-02",
-        "tola24k": 370633,
+        "tola24k": 370620,
         "spotUsdOz": 3577.629883
       }
     ]
@@ -394,8 +394,8 @@
     "url": "https://ogra.org.pk/download/17375?lang=en"
   },
   "reference": {
-    "date": "2027-01-01",
-    "usd": 276.26,
+    "date": "2027-01-02",
+    "usd": 276.25,
     "source": "Frankfurter central-bank reference rate"
   },
   "otherCurrencies": {
@@ -403,7 +403,7 @@
     "source": "Frankfurter (central-bank reference rates) applied to the dollar rate",
     "rates": {
       "USD": {
-        "rate": 276.26,
+        "rate": 276.25,
         "date": "2027-01-02"
       },
       "AED": {
@@ -412,14 +412,14 @@
       },
       "SAR": {
         "rate": 73.67,
-        "date": "2027-01-01"
+        "date": "2027-01-02"
       },
       "GBP": {
-        "rate": 351.49,
+        "rate": 351.43,
         "date": "2027-01-02"
       },
       "EUR": {
-        "rate": 292.92,
+        "rate": 292.84,
         "date": "2027-01-02"
       },
       "JPY": {
@@ -427,27 +427,27 @@
         "date": "2027-01-02"
       },
       "QAR": {
-        "rate": 75.9,
-        "date": "2027-01-01"
+        "rate": 75.89,
+        "date": "2027-01-02"
       },
       "KWD": {
-        "rate": 886.44,
+        "rate": 886.38,
         "date": "2027-01-02"
       },
       "OMR": {
-        "rate": 718.49,
-        "date": "2027-01-01"
+        "rate": 718.47,
+        "date": "2027-01-02"
       },
       "BHD": {
-        "rate": 734.73,
-        "date": "2027-01-01"
+        "rate": 734.71,
+        "date": "2027-01-02"
       },
       "CAD": {
-        "rate": 191.62,
+        "rate": 191.59,
         "date": "2027-01-02"
       },
       "AUD": {
-        "rate": 179.12,
+        "rate": 179.1,
         "date": "2027-01-02"
       },
       "CNY": {
@@ -455,7 +455,7 @@
         "date": "2027-01-02"
       },
       "MYR": {
-        "rate": 66.18,
+        "rate": 66.17,
         "date": "2027-01-02"
       },
       "TRY": {
@@ -468,24 +468,24 @@
       },
       "BDT": {
         "rate": 2.2,
-        "date": "2027-01-01"
+        "date": "2027-01-02"
       }
     }
   },
   "gold": {
     "date": "2027-01-02",
-    "updated": "2027-01-01T20:16:00Z",
+    "updated": "2027-01-02T11:39:01Z",
     "spotUsdOz": 3577.629883,
-    "usdPkr": 276.26,
+    "usdPkr": 276.25,
     "premiumPct": 0,
-    "gram24k": 31776,
-    "tola24k": 370633,
-    "tenGram24k": 317764,
-    "gram22k": 29128,
-    "tola22k": 339747,
-    "tenGram22k": 291283,
-    "tola21k": 324304,
-    "tola18k": 277975,
+    "gram24k": 31775,
+    "tola24k": 370620,
+    "tenGram24k": 317752,
+    "gram22k": 29127,
+    "tola22k": 339735,
+    "tenGram22k": 291273,
+    "tola21k": 324292,
+    "tola18k": 277965,
     "silverSpotUsdOz": 42.261501,
     "silverTola": 4378,
     "source": "World spot price (gold-api.com) converted at the open-market dollar rate"
